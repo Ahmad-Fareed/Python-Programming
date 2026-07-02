@@ -1,5 +1,6 @@
 from flask import Flask,render_template,request,redirect
 from db import DataBase
+import api 
 
 dbo = DataBase()
 
@@ -43,5 +44,13 @@ def profile():
 @app.route('/ner')
 def ner():
     return render_template('ner.html')
+
+@app.route('/perform_ner',methods=['POST'])
+def perform_ner():
+    text = request.form['text']
+    result = api.perform_ner(text)
+    # Process the NER logic here
+    print(result)
+    return "Something"  # Placeholder, replace with actual NER results
 
 app.run(debug=True)

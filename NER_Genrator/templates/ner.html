@@ -2,13 +2,30 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NER</title>
 </head>
 <body>
     <p>Welcome to the NER Page!</p>
+    {% if result %}
+        {% if result.ok %}
+            <h4>Named Entities</h4>
+            {% if result.entities %}
+                <ul>
+                    {% for entity in result.entities %}
+                        <li>{{ entity.word }} - {{ entity.label }} ({{ entity.score }}%)</li>
+                    {% endfor %}
+                </ul>
+            {% else %}
+                <p>No named entities found.</p>
+            {% endif %}
+        {% else %}
+            <p style="color:red">{{ result.error }}</p>
+        {% endif %}
+    {% endif %}
+
     <form action="/perform_ner" method="POST">
-        <textarea name="text" rows="10" cols="50" placeholder="Enter text for NER"></textarea><br><br>
+        <textarea name="text" rows="10" cols="50" placeholder="Enter text for NER">{{ text or '' }}</textarea><br><br>
         <button type="submit">Submit</button>
     </form>
 </body>

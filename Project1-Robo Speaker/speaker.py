@@ -14,7 +14,7 @@ def speak(text):
     for i in text:
         engine.say(text)
         engine.runAndWait()
-        time.sleep(1)
+        time.sleep(100)
 
 
 if __name__ == "__main__":

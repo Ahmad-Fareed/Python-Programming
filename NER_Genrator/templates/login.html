@@ -7,7 +7,11 @@
 </head>
 <body>
     <h3>Login Here</h3>
-    <form>
+    {% if message %}
+        <p style="color:green">{{ message }}</p>
+    {% endif %}
+    
+    <form action="/perform_login" method="POST">
         <label>Email</label><br>
         <input type="email" name="email" placeholder="Enter your email">
         <br><br>

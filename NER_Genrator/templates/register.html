@@ -7,6 +7,10 @@
 </head>
 <body>
     <h3>Register Here</h3>
+     {% if message %}
+        <p style="color:green">{{ message }}</p>
+    {% endif %}
+    
     <form action="/registration" method="POST">
         <label>Username</label><br>
         <input type="text" name="username" placeholder="Enter your username">   <br><br>

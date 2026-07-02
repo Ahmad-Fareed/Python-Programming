@@ -1,10 +1,11 @@
-from flask import Flask
+from flask import Flask,render_template
 
 app = Flask(__name__)
 
 @app.route('/')
 def index():
-    return "Hello World Made using flask"
+    return render_template('login.html')
 
 app.run(debug=True)
 
+print()

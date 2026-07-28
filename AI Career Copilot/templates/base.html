@@ -7,6 +7,25 @@
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
 <body>
-    
+    <header>
+        <div class="container">
+            <nav>
+                <a href="/Chats">Chats</a>
+                <a href="/Dashboard">DashBoard</a>
+                <a href="/Logout">Logout</a>
+            </nav>
+        </div>
+    </header>
+    <main class="container">
+        {% block content %}
+        {% endblock %}
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 AI Career Copilot. All rights reserved.</p>
+        </div>
+    </footer>
 </body>
 </html>

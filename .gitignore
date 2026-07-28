@@ -4,6 +4,7 @@ env/
 ENV/
 *.env
 .env
+AI Career Copilot/.env
 __pycache__/
 *.py[cod]
 *.pyo

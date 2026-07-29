@@ -5,8 +5,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    {% extends "base.html" %}
+    
 </head>
 <body>
-    
+    <div class="auth-container">
+        <div class="authcard">
+            <h2>Create Account</h2>
+            <p class="sub-text">
+                Welcome! Start Your journey with AI Career Copilot by creating an account. Please fill in the details below to get started.
+            </p>
+            <form method="POST" action="/signup">
+                <input type="email" name="email" placeholder="Email" required>
+                <input type="password" name="password" placeholder="Password" required>
+                <button type="submit">Sign Up</button>
+            </form>
+        </div>
+    </div>
 </body>
 </html>

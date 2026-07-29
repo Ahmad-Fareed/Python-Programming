@@ -16,6 +16,51 @@
             <input name="role" type="text" placeholder="Enter the role you are applying for (e.g., Software Engineer)" required>
             <button type="submit">Analyze Resume</button>   
     </div>
+
+    {% if results %}
+    <div class="red">
+        {% if results.error %}
+            <p style="color: red;">{{ results.error }}</p>
+        {% else %}
+            <h2>Analysis Results</h2>
+            <p><strong>Score:</strong> {{ results.score }}</p>
+            <p><strong>Feedback:</strong> {{ results.feedback }}</p>
+        {% endif %}
+
+        <h3>Skills</h3>
+        <ul>
+            {% for skill in results.get("skills", []) %}
+                <li>{{ skill }}</li>
+            {% endfor %}
+        </ul>
+
+        <h3>Missing Skills</h3>
+        <ul>
+            {% for skill in results.get("missing_skills", []) %}
+                <li>{{ skill }}</li>
+            {% endfor %}
+        </ul>
+         
+
+        <h3>Roadmap</h3>
+        <ul>
+            {% for step in results.get("roadmap", []) %}
+                <li>{{ step }}</li>
+            {% endfor %}
+        </ul>
+
+        <h3>Interview Questions</h3>
+        <ul>
+            {% for step in results.get("interview_questions", []) %}
+                <li>{{ step }}</li>
+            {% endfor %}
+        </ul>
+
+
+
+    </div>
+    
+    {% endif %}
     {% endblock %}
 </body>
 </html>

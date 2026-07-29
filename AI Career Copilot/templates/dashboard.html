@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    {% block content %}
+    <h1>Welcome to the Resume Analyzer</h1>
+    <div class="card">
+        <p>To continue, please upload or paste your resume and we will analyze it for you.</p>
+        <form method="POST" action="/analyze_resume" enctype="multipart/form-data">
+            <textarea name="resume_text" placeholder="Paste your resume here or upload it below." rows="10" cols="50"></textarea>
+            <input type="file" name="resume" accept=".pdf,.doc,.docx" required>
+            <input name="role" type="text" placeholder="Enter the role you are applying for (e.g., Software Engineer)" required>
+            <button type="submit">Analyze Resume</button>   
+    </div>
+    {% endblock %}
+</body>
+</html>

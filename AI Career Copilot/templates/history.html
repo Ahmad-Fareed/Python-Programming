@@ -23,6 +23,14 @@
                 <li>{{ skill }}</li>
             {% endfor %}
         </ul>
+
+        <h3>Missing Skills</h3>
+        <ul>
+            {% for skill in results.get("missing_skills", []) %}
+                <li>{{ skill }}</li>
+            {% endfor %}
+        </ul>
+        
                </div>
     {% endif %}
     {% endblock %}

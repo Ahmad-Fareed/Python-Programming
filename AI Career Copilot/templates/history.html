@@ -14,6 +14,15 @@
             {% for entry in history %}
                <div class="card">
                 <p><strong>Resume Preview:</strong></p>
+                <p>{{ entry.resume_text[:200] }}{% if entry.resume_text|length > 200 %}...{% endif %}</p>
+                <hr>
+
+                <h3>Skills</h3>
+        <ul>
+            {% for skill in results.get("skills", []) %}
+                <li>{{ skill }}</li>
+            {% endfor %}
+        </ul>
                </div>
     {% endif %}
     {% endblock %}

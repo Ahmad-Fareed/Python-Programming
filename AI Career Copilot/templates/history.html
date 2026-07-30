@@ -6,6 +6,16 @@
     <title>Document</title>
 </head>
 <body>
-    
+    {% extends "base.html" %}
+    {% block content %}
+    <h2>Your History</h2>
+    {% if history %}
+        <ul>
+            {% for entry in history %}
+               <div class="card">
+                <p><strong>Resume Preview:</strong></p>
+               </div>
+    {% endif %}
+    {% endblock %}
 </body>
 </html>

@@ -30,7 +30,15 @@
                 <li>{{ skill }}</li>
             {% endfor %}
         </ul>
-        
+
+        <h3>Roadmap</h3>
+        <ul>
+            {% for step in results.get("roadmap", []) %}
+                <li>{{ step }}</li>
+            {% endfor %}
+        </ul>
+
+
                </div>
     {% endif %}
     {% endblock %}

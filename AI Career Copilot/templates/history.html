@@ -38,6 +38,13 @@
             {% endfor %}
         </ul>
 
+        <h3>Interview Questions</h3>
+        <ul>
+            {% for step in results.get("interview_questions", []) %}
+                <li>{{ step }}</li>
+            {% endfor %}
+        </ul>
+
 
                </div>
     {% endif %}

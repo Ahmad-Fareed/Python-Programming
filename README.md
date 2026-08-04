@@ -208,3 +208,30 @@ HF_API_TOKEN=your_huggingface_api_token_here
 
 > 💡 **Tip:** Get a free HuggingFace API token at [huggingface.co/settings/tokens](https://huggingface.co/settings/tokens)
 
+---
+
+## 📂 Repository Structure
+
+```
+Python-Programming/
+│
+├── 🤖 AI Career Copilot/          # AI-powered career guidance platform
+│   ├── app.py                      # Main Flask application
+│   ├── db.py                       # Database engine & session
+│   ├── model.py                    # SQLAlchemy ORM models
+│   └── templates/                  # Jinja2 HTML templates
+│
+├── 🏷️ NER_Genrator/               # Named Entity Recognition app
+│   ├── api.py                      # HuggingFace API client
+│   ├── db.py                       # JSON-based user store
+│   ├── ner_app.py                  # Flask app & auth routes
+│   ├── users.json                  # User data
+│   └── templates/                  # Web interface templates
+│
+├── 🔊 Project1-Robo Speaker/      # Text-to-Speech tool
+│   └── speaker.py                  # Cross-platform TTS
+│
+├── .gitignore                      # Git ignore rules
+└── README.md                       # You are here! 📍
+```
+

@@ -117,3 +117,43 @@ NER_Genrator/
 </tr>
 </table>
 
+---
+
+## 🔊 Robo Speaker
+
+<table>
+<tr>
+<td width="60%">
+
+### 🎯 What it does
+A fun **Text-to-Speech automation tool** that converts your text input into spoken words. Features cross-platform support with automatic detection of macOS (`say` command) and Windows/Linux (`pyttsx3`).
+
+### ✨ Key Features
+- 🗣️ **Text-to-Speech** — Convert any text to natural-sounding speech
+- 🖥️ **Cross-Platform** — Automatic OS detection (macOS / Windows / Linux)
+- 🔄 **Interactive Loop** — Continuous input until you quit
+- ⚡ **Lightweight** — Minimal dependencies, instant setup
+
+### 🛠️ Tech Stack
+`pyttsx3` `platform` `macOS say command`
+
+</td>
+<td width="40%">
+
+```
+Project1-Robo Speaker/
+└── 🔊 speaker.py     # Main TTS application
+```
+
+### 🚀 Quick Start
+```bash
+cd "Project1-Robo Speaker"
+python speaker.py
+# Type anything → hear it spoken!
+# Type 'q' to quit
+```
+
+</td>
+</tr>
+</table>
+

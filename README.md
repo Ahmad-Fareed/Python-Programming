@@ -293,3 +293,18 @@ If you found this project helpful or interesting, please consider giving it a **
 
 It motivates me to keep building and sharing more projects! 🚀
 
+---
+
+<div align="center">
+
+### 🐍 Happy Coding! 🐍
+
+<br/>
+
+**[⬆ Back to Top](#-python-programming)**
+
+<br/>
+
+<sub>Built with ❤️ by <a href="https://github.com/Ahmad-Fareed">Ahmad Fareed</a></sub>
+
+</div>

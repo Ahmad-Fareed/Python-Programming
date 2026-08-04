@@ -235,3 +235,21 @@ Python-Programming/
 └── README.md                       # You are here! 📍
 ```
 
+---
+
+## 🧰 Tech Stack Overview
+
+<div align="center">
+
+| Category | Technologies |
+|:--------:|:------------|
+| **Language** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
+| **Web Framework** | ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) |
+| **Database** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![JSON](https://img.shields.io/badge/JSON-000000?style=flat-square&logo=json&logoColor=white) |
+| **ORM** | ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white) |
+| **AI / ML** | ![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black) ![Google Gemini](https://img.shields.io/badge/Gemini_AI-4285F4?style=flat-square&logo=google&logoColor=white) |
+| **NLP** | ![BERT](https://img.shields.io/badge/BERT_NER-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) |
+| **TTS** | ![pyttsx3](https://img.shields.io/badge/pyttsx3-008080?style=flat-square&logo=python&logoColor=white) |
+
+</div>
+

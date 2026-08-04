@@ -76,3 +76,44 @@ AI Career Copilot/
 </tr>
 </table>
 
+---
+
+## 🏷️ NER Generator
+
+<table>
+<tr>
+<td width="60%">
+
+### 🎯 What it does
+A **Named Entity Recognition (NER)** web application that extracts and classifies entities like **people**, **organizations**, **locations**, and more from any text input — powered by HuggingFace's BERT model.
+
+### ✨ Key Features
+- 🏷️ **Entity Extraction** — Identifies persons, organizations, locations & miscellaneous entities
+- 🤗 **HuggingFace Integration** — Uses `dslim/bert-base-NER` model via API
+- 🔐 **User System** — Registration & login with JSON-based storage
+- 📊 **Confidence Scores** — Shows accuracy percentage for each detected entity
+- 🎨 **Clean Web UI** — Simple, intuitive interface for text analysis
+
+### 🛠️ Tech Stack
+`Flask` `HuggingFace Inference API` `BERT NER` `JSON Database`
+
+</td>
+<td width="40%">
+
+```
+NER_Genrator/
+├── 🌐 api.py          # HuggingFace API integration
+├── 🗄️ db.py           # JSON-based user database
+├── 📄 ner_app.py      # Flask app & routes
+├── 📋 users.json      # User data storage
+└── 🎨 templates/
+    ├── login.html      # Login page
+    ├── register.html   # Registration page
+    ├── profile.html    # User profile
+    └── ner.html        # NER analysis page
+```
+
+</td>
+</tr>
+</table>
+

@@ -36,3 +36,43 @@ Whether you're a beginner exploring Python or an experienced developer looking f
 | 3 | [🔊 Robo Speaker](#-robo-speaker) | Text-to-Speech automation tool | pyttsx3, Platform Detection |
 
 ---
+
+## 🤖 AI Career Copilot
+
+<table>
+<tr>
+<td width="60%">
+
+### 🎯 What it does
+An **AI-powered career guidance platform** that helps users navigate their professional journey. Upload your resume, get personalized career advice, and track your progress over time.
+
+### ✨ Key Features
+- 🔐 **User Authentication** — Secure signup/login with session management
+- 📄 **Resume Parsing** — Supports PDF & DOCX file uploads
+- 🧠 **AI-Powered Analysis** — Leverages Google Gemini for intelligent career insights
+- 📊 **Interactive Dashboard** — Track career progress and recommendations
+- 📜 **History Tracking** — View past analyses including skills, roadmaps & more
+
+### 🛠️ Tech Stack
+`Flask` `SQLAlchemy` `Google Gemini API` `PyPDF2` `python-docx` `MySQL`
+
+</td>
+<td width="40%">
+
+```
+AI Career Copilot/
+├── 📄 app.py          # Flask routes & main app
+├── 🗄️ db.py           # Database configuration
+├── 📦 model.py        # SQLAlchemy models
+└── 🎨 templates/
+    ├── base.html       # Base layout
+    ├── login.html      # Login page
+    ├── signup.html      # Registration
+    ├── dashboard.html   # Main dashboard
+    └── history.html     # Analysis history
+```
+
+</td>
+</tr>
+</table>
+

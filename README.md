@@ -26,3 +26,13 @@
 Whether you're a beginner exploring Python or an experienced developer looking for inspiration, there's something here for you! 🎯
 
 ---
+
+## 📑 Table of Contents
+
+| # | Project | Description | Tech Stack |
+|:-:|---------|-------------|:----------:|
+| 1 | [🤖 AI Career Copilot](#-ai-career-copilot) | AI-powered career guidance platform | Flask, SQLAlchemy, Gemini AI |
+| 2 | [🏷️ NER Generator](#️-ner-generator) | Named Entity Recognition web app | Flask, HuggingFace API, BERT |
+| 3 | [🔊 Robo Speaker](#-robo-speaker) | Text-to-Speech automation tool | pyttsx3, Platform Detection |
+
+---

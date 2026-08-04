@@ -273,3 +273,15 @@ Contributions are what make the open-source community amazing! Any contributions
 
 This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
 
+---
+
+## 👨‍💻 Author
+
+<div align="center">
+
+**Ahmad Fareed**
+
+[![GitHub](https://img.shields.io/badge/GitHub-Ahmad--Fareed-181717?style=for-the-badge&logo=github)](https://github.com/Ahmad-Fareed)
+
+</div>
+

@@ -190,3 +190,21 @@ source .venv/bin/activate
 pip install flask sqlalchemy PyPDF2 python-docx pyttsx3
 ```
 
+---
+
+## 🔑 Environment Variables
+
+Some projects require environment variables. Create a `.env` file in the respective project directory:
+
+#### AI Career Copilot
+```env
+DATABASE_URL=mysql+pymysql://user:password@host:port/database
+```
+
+#### NER Generator
+```env
+HF_API_TOKEN=your_huggingface_api_token_here
+```
+
+> 💡 **Tip:** Get a free HuggingFace API token at [huggingface.co/settings/tokens](https://huggingface.co/settings/tokens)
+

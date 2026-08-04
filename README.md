@@ -16,3 +16,13 @@
 </div>
 
 <br/>
+
+---
+
+## 🌟 About
+
+> **This repository is a curated collection of Python projects** that showcase various domains of software development — from **AI-powered career tools** and **Natural Language Processing** to **text-to-speech automation**. Each project is designed to solve real-world problems while demonstrating modern Python practices.
+
+Whether you're a beginner exploring Python or an experienced developer looking for inspiration, there's something here for you! 🎯
+
+---

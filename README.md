@@ -157,3 +157,36 @@ python speaker.py
 </tr>
 </table>
 
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+```bash
+# Make sure you have Python 3.10+ installed
+python --version
+```
+
+### Installation
+
+```bash
+# 1. Clone the repository
+git clone https://github.com/Ahmad-Fareed/Python-Programming.git
+
+# 2. Navigate into the project
+cd Python-Programming
+
+# 3. Create a virtual environment
+python -m venv .venv
+
+# 4. Activate it
+# Windows:
+.venv\Scripts\activate
+# macOS/Linux:
+source .venv/bin/activate
+
+# 5. Install dependencies for the project you want to run
+pip install flask sqlalchemy PyPDF2 python-docx pyttsx3
+```
+
